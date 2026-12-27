@@ -10,6 +10,8 @@ so teachers, coaches, outdoor workers and families can plan outdoor time safely.
 - Labels each hour: Safe, Caution, Extreme caution, Danger or Extreme danger
 - Reports the hottest hour
 
+![48-hour heat forecast for Al Ain](heat_chart.png)
+
 ## How to run it
 1. Open [Google Colab](https://colab.research.google.com) and create a new notebook
 2. Paste the code from `heat_alert.py` into a cell
@@ -20,6 +22,5 @@ so teachers, coaches, outdoor workers and families can plan outdoor time safely.
 - Heat index formula and risk levels: [US National Weather Service](https://www.wpc.ncep.noaa.gov/html/heatindex_equation.shtml)
 
 ## Next steps
-- Add a chart of the 48-hour forecast
 - Show results in Arabic and English
 - Compare Al Ain, Abu Dhabi and Dubai
